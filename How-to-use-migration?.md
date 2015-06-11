@@ -60,3 +60,17 @@ php console migrate down
 | --env | environment  |  dev | dev/test/prod  |
 | --path  | path to migration files directory  | PROJECT_ROOT/var/migrations  |   |
 | --db  | Doctrine DBAL Connection name  | 'db' (retrieve internally as $app['db'])  |   |
+
+* define options through your injected $app
+```php
+$app['db.options'] = [
+    'driver'    => 'pdo_mysql',
+    'host'      => 'localhost',
+    'dbname'    => 'leia', // 'smartship',
+    'user'      => 'root',
+    'password'  => '',
+    'charset'   => 'utf8',
+];
+
+$app['migrations.path'] = '/PATH/TO/MIGRATIONS';
+```
