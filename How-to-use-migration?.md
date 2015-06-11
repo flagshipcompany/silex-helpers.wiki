@@ -47,9 +47,9 @@ php console migrate:make create_table_entity_XXXX
 * Once you define your migration SQL statement, run migrate up
 `php console migrate` or `php console migrate up`
 * To migrate down, simply:
-`sh php console migrate down`
+`php console migrate down`
 * options & parameters:
-|   |   |   |   |
+| option  | description  |  default |  example |
 |---|---|---|---|
 | --env | environment  |  dev | dev/test/prod  |
 | --path  | path to migration files directory  | PROJECT_ROOT/var/migrations  |   |
