@@ -1,4 +1,7 @@
 1. add dependency into your project
+```
+"flagshipcompany/silex-helpers": "@dev",
+```
 2. run composer update
 3. create a console file within your project's directory
 4. your console may look like the following:
