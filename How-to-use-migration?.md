@@ -1,5 +1,6 @@
+# Installation & Setup
 1. add dependency into your project
-```
+```json
 "flagshipcompany/silex-helpers": "@dev",
 ```
 2. run composer update
@@ -38,3 +39,18 @@ $cli->add(new MigrateMakeCommand($app));
 $cli->run();
 
 ```
+# Usage
+* Scaffolding for new migration file:
+```
+php console migrate:make create_table_entity_XXXX
+```
+* Once you define your migration SQL statement, run migrate up
+`php console migrate` or `php console migrate up`
+* To migrate down, simply:
+`php console migrate down`
+* options & parameters:
+|   |   |   |   |
+|---|---|---|---|
+| --env | environment  |  dev | dev/test/prod  |
+| --path  | path to migration files directory  | PROJECT_ROOT/var/migrations  |   |
+| --db  | Doctrine DBAL Connection name  | 'db' (retrieve internally as $app['db'])  |   |
