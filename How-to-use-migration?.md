@@ -52,7 +52,7 @@ php console migrate:make create_table_entity_XXXX
 ```
 * Once you define your migration SQL statement, run migrate up
 ```bash
-php console migrate` or `php console migrate up
+php console migrate or php console migrate up
 ```
 * To migrate down, simply:
 ```bash
