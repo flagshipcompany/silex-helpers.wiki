@@ -65,7 +65,7 @@ php console migrate down
 |---|---|---|---|
 | --env | environment  |  dev | dev/test/prod  |
 | --path  | path to migration files directory  | PROJECT_ROOT/var/migrations  |   |
-| --db  | Doctrine DBAL Connection name  | 'db' (retrieve internally as $app['db'])  |   |
+| --db  | Doctrine DBAL Connection name  | 'db_XXX' (retrieve internally as $app['dbs']['db_XXX'])  |   |
 
 * define options through your injected $app
 ```php
