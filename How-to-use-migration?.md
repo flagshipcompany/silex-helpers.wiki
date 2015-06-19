@@ -69,14 +69,5 @@ php console migrate down
 
 * define options through your injected $app
 ```php
-$app['db.options'] = [
-    'driver'    => 'pdo_mysql',
-    'host'      => 'localhost',
-    'dbname'    => 'leia', // 'smartship',
-    'user'      => 'root',
-    'password'  => '',
-    'charset'   => 'utf8',
-];
-
 $app['migrations.path'] = '/PATH/TO/MIGRATIONS';
 ```
